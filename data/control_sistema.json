@@ -1,0 +1,11 @@
+{
+  "periodo_actual": "2026-W17",
+  "estado": "cerrado",
+  "fecha_apertura": "2026-04-21T04:00:00.163Z",
+  "proxima_clausura": "2026-04-20T18:00:00.000Z",
+  "bloqueado_edicion": true,
+  "ultimo_cierre": "2026-04-21T15:45:30.962Z",
+  "abierto_por": "sistema (automático)",
+  "cerrado_por": "admin",
+  "proxima_apertura": "2026-04-22T06:00:00.000Z"
+}

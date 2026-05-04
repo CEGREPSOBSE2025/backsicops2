@@ -1,0 +1,267 @@
+[
+  {
+    "id": 1,
+    "timestamp": "2025-01-07T09:20:00Z",
+    "usuario": "carlos@obra.com",
+    "obra_id": 1,
+    "accion": "actualizar",
+    "porcentaje_anterior": 38,
+    "porcentaje_nuevo": 45,
+    "delta": 7,
+    "confirmado": true,
+    "cambio_id": "hist_001",
+    "ip": "192.168.1.101"
+  },
+  {
+    "id": 2,
+    "timestamp": "2025-01-07T11:42:00Z",
+    "usuario": "admin@obra.com",
+    "obra_id": 2,
+    "accion": "actualizar",
+    "porcentaje_anterior": 95,
+    "porcentaje_nuevo": 100,
+    "delta": 5,
+    "confirmado": true,
+    "cambio_id": "hist_002",
+    "ip": "192.168.1.100"
+  },
+  {
+    "id": 3,
+    "timestamp": "2025-01-07T08:30:00Z",
+    "usuario": "ana@obra.com",
+    "obra_id": 3,
+    "accion": "actualizar",
+    "porcentaje_anterior": 65,
+    "porcentaje_nuevo": 72,
+    "delta": 7,
+    "confirmado": true,
+    "cambio_id": "hist_003",
+    "ip": "192.168.1.103"
+  },
+  {
+    "id": 4,
+    "timestamp": "2025-01-07T10:05:00Z",
+    "usuario": "maria@obra.com",
+    "obra_id": 4,
+    "accion": "actualizar",
+    "porcentaje_anterior": 80,
+    "porcentaje_nuevo": 88,
+    "delta": 8,
+    "confirmado": true,
+    "cambio_id": "hist_004",
+    "ip": "192.168.1.105"
+  },
+  {
+    "id": 5,
+    "timestamp": "2025-01-07T12:00:00Z",
+    "usuario": "sistema",
+    "obra_id": null,
+    "accion": "cierre_automatico",
+    "porcentaje_anterior": null,
+    "porcentaje_nuevo": null,
+    "delta": null,
+    "confirmado": true,
+    "cambio_id": "cierre_2025-01-W01",
+    "ip": "127.0.0.1"
+  },
+  {
+    "id": 6,
+    "timestamp": "2026-04-11T18:45:56.195Z",
+    "usuario": "admin@obra.com",
+    "obra_id": 9,
+    "accion": "actualizar",
+    "porcentaje_anterior": 0,
+    "porcentaje_nuevo": 80,
+    "delta": 80,
+    "confirmado": true,
+    "cambio_id": "tmp_mnuoqqn9_dw43v",
+    "motivo": "",
+    "ip": "::1"
+  },
+  {
+    "id": 7,
+    "timestamp": "2026-04-13T16:00:00.382Z",
+    "usuario": "sistema",
+    "obra_id": null,
+    "accion": "cierre_automatico",
+    "porcentaje_anterior": null,
+    "porcentaje_nuevo": null,
+    "delta": null,
+    "confirmado": true,
+    "cambio_id": "cierre_2025-01-W02",
+    "ip": "127.0.0.1",
+    "resumen": {
+      "total": 25,
+      "actualizadas": 13,
+      "no_actualizadas": 12
+    }
+  },
+  {
+    "id": 8,
+    "timestamp": "2026-04-15T01:42:01.636Z",
+    "usuario": "actualizacion_dgcop",
+    "obra_id": 1,
+    "accion": "actualizar",
+    "porcentaje_anterior": 45,
+    "porcentaje_nuevo": 58,
+    "delta": 13,
+    "confirmado": true,
+    "cambio_id": "tmp_mnzdxksx_tt0f4",
+    "motivo": "Actualización inline",
+    "ip": "::1"
+  },
+  {
+    "id": 9,
+    "timestamp": "2026-04-15T01:42:52.079Z",
+    "usuario": "actualizacion_dgcop",
+    "obra_id": 3,
+    "accion": "actualizar",
+    "porcentaje_anterior": 72,
+    "porcentaje_nuevo": 86,
+    "delta": 14,
+    "confirmado": true,
+    "cambio_id": "tmp_mnzdynq5_z18of",
+    "motivo": "Actualización inline",
+    "ip": "::1"
+  },
+  {
+    "id": 10,
+    "timestamp": "2026-04-15T01:43:45.153Z",
+    "usuario": "sistema",
+    "obra_id": null,
+    "accion": "cierre_automatico",
+    "porcentaje_anterior": null,
+    "porcentaje_nuevo": null,
+    "delta": null,
+    "confirmado": true,
+    "cambio_id": "cierre_2026-W16",
+    "ip": "127.0.0.1",
+    "resumen": {
+      "total": 25,
+      "actualizadas": 12,
+      "no_actualizadas": 13
+    }
+  },
+  {
+    "id": 11,
+    "timestamp": "2026-04-15T16:00:01.003Z",
+    "usuario": "sistema",
+    "obra_id": null,
+    "accion": "cierre_automatico",
+    "porcentaje_anterior": null,
+    "porcentaje_nuevo": null,
+    "delta": null,
+    "confirmado": true,
+    "cambio_id": "cierre_2026-W16",
+    "ip": "127.0.0.1",
+    "resumen": {
+      "total": 25,
+      "actualizadas": 12,
+      "no_actualizadas": 13
+    }
+  },
+  {
+    "id": 12,
+    "timestamp": "2026-04-16T16:00:00.507Z",
+    "usuario": "sistema",
+    "obra_id": null,
+    "accion": "cierre_automatico",
+    "porcentaje_anterior": null,
+    "porcentaje_nuevo": null,
+    "delta": null,
+    "confirmado": true,
+    "cambio_id": "cierre_2026-W16",
+    "ip": "127.0.0.1",
+    "resumen": {
+      "total": 25,
+      "actualizadas": 12,
+      "no_actualizadas": 13
+    }
+  },
+  {
+    "id": 13,
+    "timestamp": "2026-04-17T01:29:07.392Z",
+    "usuario": "admin",
+    "obra_id": 1,
+    "accion": "actualizar",
+    "porcentaje_anterior": 58,
+    "porcentaje_nuevo": 85,
+    "delta": 27,
+    "confirmado": true,
+    "cambio_id": "tmp_mo28copz_645mq",
+    "motivo": "Actualización inline",
+    "ip": "::1"
+  },
+  {
+    "id": 14,
+    "timestamp": "2026-04-17T01:50:39.945Z",
+    "usuario": "sistema",
+    "obra_id": null,
+    "accion": "cierre_automatico",
+    "porcentaje_anterior": null,
+    "porcentaje_nuevo": null,
+    "delta": null,
+    "confirmado": true,
+    "cambio_id": "cierre_2026-W16",
+    "ip": "127.0.0.1",
+    "resumen": {
+      "total": 25,
+      "actualizadas": 12,
+      "no_actualizadas": 13
+    }
+  },
+  {
+    "id": 15,
+    "timestamp": "2026-04-17T02:31:33.423Z",
+    "usuario": "sistema",
+    "obra_id": null,
+    "accion": "cierre_automatico",
+    "porcentaje_anterior": null,
+    "porcentaje_nuevo": null,
+    "delta": null,
+    "confirmado": true,
+    "cambio_id": "cierre_2026-W16",
+    "ip": "127.0.0.1",
+    "resumen": {
+      "total": 25,
+      "actualizadas": 12,
+      "no_actualizadas": 13
+    }
+  },
+  {
+    "id": 16,
+    "timestamp": "2026-04-17T02:41:22.157Z",
+    "usuario": "sistema",
+    "obra_id": null,
+    "accion": "cierre_automatico",
+    "porcentaje_anterior": null,
+    "porcentaje_nuevo": null,
+    "delta": null,
+    "confirmado": true,
+    "cambio_id": "cierre_2026-W16",
+    "ip": "127.0.0.1",
+    "resumen": {
+      "total": 25,
+      "actualizadas": 12,
+      "no_actualizadas": 13
+    }
+  },
+  {
+    "id": 17,
+    "timestamp": "2026-04-21T15:45:30.949Z",
+    "usuario": "sistema",
+    "obra_id": null,
+    "accion": "cierre_automatico",
+    "porcentaje_anterior": null,
+    "porcentaje_nuevo": null,
+    "delta": null,
+    "confirmado": true,
+    "cambio_id": "cierre_2026-W17",
+    "ip": "127.0.0.1",
+    "resumen": {
+      "total": 25,
+      "actualizadas": 12,
+      "no_actualizadas": 13
+    }
+  }
+]
